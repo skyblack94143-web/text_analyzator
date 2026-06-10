@@ -1,0 +1,10 @@
+Анализ логов
+Дата: 10.06.2026 20:33:04,40
+
+Найденные строки:
+
+logs\app.log:2:WARNING Demo warning for log analyzer
+logs\app.log:3:ERROR Demo error for log analyzer
+logs\run_20260610_203027.log:38:SyntaxError: f-string: invalid syntax
+
+[INFO] Найдены потенциальные ошибки.

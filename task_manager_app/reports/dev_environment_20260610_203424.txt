@@ -1,0 +1,29 @@
+============================================
+ Отчет проверки окружения разработчика
+============================================
+Дата проверки: 10.06.2026 20:34:24,46
+
+[OK] Python найден
+Python 3.11.9
+
+[OK] Pip найден
+pip 24.0 from C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\site-packages\pip (python 3.11)
+
+[OK] Git найден
+git version 2.54.0.windows.1
+
+[НЕТ] Node.js не найден
+[НЕТ] NPM не найден
+[НЕТ] Docker не найден
+[OK] Visual Studio Code CLI найден
+1.123.2
+3c631b164c239e7aeaaae7c626b46c527b361af2
+x64
+
+[OK] Java найден
+java version "1.8.0_51"
+Java(TM) SE Runtime Environment (build 1.8.0_51-b16)
+Java HotSpot(TM) 64-Bit Server VM (build 25.51-b03, mixed mode)
+
+
+Проверка завершена.

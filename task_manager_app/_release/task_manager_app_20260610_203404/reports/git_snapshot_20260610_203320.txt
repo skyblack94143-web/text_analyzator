@@ -1,0 +1,11 @@
+Git-снимок проекта
+Дата: 10.06.2026 20:33:20,73
+
+?? .gitignore
+?? README.md
+?? reports/
+?? requirements.txt
+?? screenshots/
+?? scripts/
+?? src/
+?? tests/
